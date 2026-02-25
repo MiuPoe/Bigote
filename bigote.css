@@ -1,0 +1,193 @@
+body {
+    margin: 0;
+    background: #78a0b3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.escena {
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+.ojo {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background: black;
+    border-radius: 60%;
+    top: 250px;
+}
+
+.ojo-izq { left: 410px; }
+.ojo-der { right: -50px; }
+
+.bigotillo {
+    position: absolute;
+    left: 50%;
+    top: 200px;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    color: black;
+    box-shadow:
+        150px 240px 0 0 currentColor,
+        300px 240px 0 0 currentColor;
+}
+
+.bigotillo::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+
+.bigotillo::after {
+    content: "";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+
+.oreja {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 70px solid transparent;
+    border-right: 70px solid transparent;
+    border-bottom: 140px solid #3b3a3a;
+    top: 60px;
+}
+
+.oreja-izq {
+    left: 600px;
+    transform: rotate(20deg);
+}
+
+.oreja-der {
+    right: 120px;
+    transform: rotate(-20deg);
+}
+
+.oreja-interna {
+    position: absolute;
+    left: -50px;
+    top: 35px;
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #c59cb3f1;
+}
+
+.monoculo {
+    position: absolute;
+    top: 240px;       /* alineado con el ojo */
+    left: 400px;      /* ajustado al ojo izquierdo */
+    width: 95px;
+    height: 95px;
+    border: 6px solid black;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+}
+
+.monoculo::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+    top: 15px;
+    left: 20px;
+}
+
+.cadena {
+    position: absolute;
+    width: 3px;
+    height: 120px;
+    background: black;
+    top: 90px;
+    left: 50%;
+}
+.sombrero {
+    position: absolute;
+    top: 45px;
+    left: 89%;
+    transform: translateX(-50%);
+}
+
+.copa {
+    width: 150px;
+    height: 130px;
+    background: black;
+    border-radius: 10px 10px 0 0;
+    position: relative;
+}
+
+.copa::after {
+    content: "";
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    height: 20px;
+    background: #222; /* banda elegante */
+}
+
+.ala {
+    width: 250px;
+    height: 30px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.cara {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: #3b3a3a; /* plomo elegante */
+    border-radius: 50%;
+    top: 160px;
+    left: 89%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+
+.cara {
+    z-index: 0;
+}
+
+.oreja {
+    z-index: 2;
+}
+
+.ojo,
+.bigotillo,
+.monoculo {
+    z-index: 3;
+}
+
+.sombrero {
+    z-index: 5;
+}
